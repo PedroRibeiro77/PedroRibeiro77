@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá! 👋 Sou Pedro
 
-<!--
-**PedroRibeiro77/PedroRibeiro77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Eu estou construindo meu caminho como desenvolvedor, com foco em C# e SQL Server.
 
-Here are some ideas to get you started:
+Hoje trabalho no suporte de um sistema de automação e gestão comercial, onde faço instalações, atualizações, instalação de banco de dados no servidor e comandos SQL quando necessário. Essa rotina me mostra de perto como um sistema é usado no dia a dia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Formação
+- Técnico em Desenvolvimento de Sistemas (concluído em 2025)
+- Análise e Desenvolvimento de Sistemas (início previsto para 2027)
+
+## 📚 Estudando agora
+- C# e programação orientada a objetos (classes e métodos)
+- Lógica de programação
+- Boas práticas de programação
+- Consultas SQL para relatórios
+
+## 🛠️ Tecnologias
+- C# e SQL Server
+- Contato com HTML, CSS e JavaScript durante o curso técnico
+
+## 🎯 Objetivo
+Atuar como desenvolvedor, criando sistemas comerciais integrados a banco de dados.
